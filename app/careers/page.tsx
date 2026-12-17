@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/layout/SiteFooter";
 import { PageHero } from "@/components/shared/PageHero";
 import { Prose } from "@/components/shared/Prose";
 import { CleanerShowcase } from "@/components/home/CleanerShowcase";
-import { CareersForm } from "@/components/careers/CareersForm";
+import { ClosedNotice } from "@/components/shared/ClosedNotice";
 
 export const metadata: Metadata = {
   title: "Careers",
@@ -27,7 +27,7 @@ export default function CareersPage() {
         <PageHero
           eyebrow="Careers"
           headline="Become a Tarnshire cleaner."
-          lede="Self-employed, fairly paid, with your own recurring clients in your own borough. Tarnshire is hiring our founding contractor cohort across Didsbury, Chorlton, and Withington now. Application below. Five-working-day response."
+          lede="Self-employed, fairly paid, with your own recurring clients in your own borough. Tarnshire is not hiring at the moment."
         />
 
         <Prose eyebrow="What we offer" heading="The deal.">
@@ -72,7 +72,11 @@ export default function CareersPage() {
 
         <CleanerShowcase />
 
-        <CareersForm />
+        <ClosedNotice
+          eyebrow="Not hiring"
+          heading="We're not hiring right now."
+          body="Tarnshire isn't taking on cleaners at the moment, so applications are closed and this page no longer collects any details."
+        />
       </main>
       <SiteFooter />
     </>

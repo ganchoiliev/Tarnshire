@@ -6,38 +6,9 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description:
-    "Contact Tarnshire. Email response within 24 hours. Premium cleaning across Greater Manchester.",
+  description: "Tarnshire is not taking bookings or enquiries at the moment.",
   alternates: { canonical: "/contact" },
 };
-
-type ContactMethod = {
-  label: string;
-  primary: string;
-  secondary: string;
-  href?: string;
-};
-
-const methods: ContactMethod[] = [
-  {
-    label: "Email",
-    primary: "hello@tarnshire.co.uk",
-    secondary: "Response within 24 working hours, Monday to Friday.",
-    href: "mailto:hello@tarnshire.co.uk",
-  },
-  {
-    label: "Bookings",
-    primary: "bookings@tarnshire.co.uk",
-    secondary: "Domestic booking enquiries. For instant booking, use the For Home page.",
-    href: "mailto:bookings@tarnshire.co.uk",
-  },
-  {
-    label: "Phone line",
-    primary: "Opens Q3 2026",
-    secondary:
-      "Phone support is on the way. Email is the fastest route to reach us today.",
-  },
-];
 
 export default function ContactPage() {
   return (
@@ -47,53 +18,27 @@ export default function ContactPage() {
         <PageHero
           eyebrow="Contact"
           headline="Get in touch."
-          lede="Email is the fastest route to Tarnshire. We respond within 24 working hours, Monday to Friday. Phone support opens in Q3 2026."
+          lede="Tarnshire is not taking bookings or enquiries at the moment."
         />
         <section className="py-16 md:py-24 bg-[var(--color-bone)]">
           <Container>
-            <ul className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-              {methods.map((m) => (
-                <li
-                  key={m.label}
-                  className="border border-[var(--color-neutral-100)] rounded-[var(--radius-md)] p-6 md:p-7 bg-[var(--color-bone)]"
-                >
-                  <p
-                    className="text-[var(--color-mineral)] font-medium uppercase mb-3"
-                    style={{ fontSize: "var(--text-label)", letterSpacing: "var(--tracking-label)" }}
-                  >
-                    {m.label}
-                  </p>
-                  {m.href ? (
-                    <a
-                      href={m.href}
-                      className="text-[var(--color-ink)] font-medium hover:text-[var(--color-mineral)] transition-colors duration-[var(--duration-fast)] underline underline-offset-4 decoration-[0.5px]"
-                      style={{
-                        fontFamily: "var(--font-display-loaded), var(--font-display)",
-                        fontSize: "var(--text-heading-lg)",
-                      }}
-                    >
-                      {m.primary}
-                    </a>
-                  ) : (
-                    <p
-                      className="text-[var(--color-neutral-700)] font-medium"
-                      style={{
-                        fontFamily: "var(--font-display-loaded), var(--font-display)",
-                        fontSize: "var(--text-heading-lg)",
-                      }}
-                    >
-                      {m.primary}
-                    </p>
-                  )}
-                  <p
-                    className="text-[var(--color-neutral-500)] mt-3"
-                    style={{ fontSize: "var(--text-body-sm)", lineHeight: 1.55 }}
-                  >
-                    {m.secondary}
-                  </p>
-                </li>
-              ))}
-            </ul>
+            <div className="border border-[var(--color-neutral-100)] rounded-[var(--radius-md)] bg-[var(--color-bone-soft)] p-8 md:p-12">
+              <p
+                className="text-[var(--color-ink)] font-medium"
+                style={{
+                  fontFamily: "var(--font-display-loaded), var(--font-display)",
+                  fontSize: "var(--text-heading-lg)",
+                }}
+              >
+                We&apos;re closed for now.
+              </p>
+              <p
+                className="text-[var(--color-neutral-700)] mt-4"
+                style={{ fontSize: "var(--text-body-lg)", lineHeight: 1.7 }}
+              >
+                Tarnshire isn&apos;t booking cleans or taking enquiries at the moment, so there&apos;s no one to contact here. Thank you for your interest.
+              </p>
+            </div>
             <div className="mt-12 flex flex-col gap-3">
               <p
                 className="text-[var(--color-neutral-500)] uppercase"

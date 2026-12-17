@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { PageHero } from "@/components/shared/PageHero";
-import { QuoteFlow } from "@/components/business/quote/QuoteFlow";
+import { ClosedNotice } from "@/components/shared/ClosedNotice";
 
 export const metadata: Metadata = {
   title: "Request a quote · Tarnshire For Business",
-  description:
-    "Request a commercial cleaning quote from Tarnshire. Six-step form, response within 24 working hours, walkthrough within five working days.",
+  description: "Tarnshire is not taking quote requests at the moment.",
+  robots: { index: false, follow: true },
   openGraph: {
     title: "Tarnshire — Request a quote",
     description:
@@ -22,11 +22,15 @@ export default function QuotePage() {
       <SiteHeader />
       <main>
         <PageHero
-          eyebrow="Request a quote"
-          headline="Six steps, then a walkthrough."
-          lede="The form below captures everything we need to bring a documented quote to your walkthrough. We respond within 24 working hours, and we'll be on site within five working days."
+          eyebrow="Quotes"
+          headline="Not taking quote requests."
+          lede="Tarnshire is not taking on commercial work at the moment."
         />
-        <QuoteFlow />
+        <ClosedNotice
+          eyebrow="Not taking quotes"
+          heading="We're closed for now."
+          body="We aren't quoting for commercial cleaning at the moment, so this page no longer collects any details. Thank you for your interest."
+        />
       </main>
       <SiteFooter />
     </>

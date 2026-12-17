@@ -14,7 +14,6 @@ import { LaunchOffer } from "@/components/home/LaunchOffer";
 import { Reviews } from "@/components/home/Reviews";
 import { EditorialPullQuote } from "@/components/home/EditorialPullQuote";
 import { FinalCTA } from "@/components/home/FinalCTA";
-import { MobileBookBar } from "@/components/home/MobileBookBar";
 
 export const metadata: Metadata = {
   title: "Tarnshire · Premium domestic cleaning in Greater Manchester",
@@ -49,7 +48,6 @@ export default function HomePage() {
         <FinalCTA />
       </main>
       <SiteFooter />
-      <MobileBookBar />
     </>
   );
 }

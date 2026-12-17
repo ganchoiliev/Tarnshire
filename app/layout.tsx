@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { playfair, dmSans } from "./fonts";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { SITE_URL } from "@/lib/site";
+import { ClosedBanner } from "@/components/layout/ClosedBanner";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -35,6 +36,7 @@ export default function RootLayout({
           fontFamily: "var(--font-sans-loaded), var(--font-sans)",
         }}
       >
+        <ClosedBanner />
         <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>

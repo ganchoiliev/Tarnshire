@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { PageHero } from "@/components/shared/PageHero";
-import { BookingFlow } from "@/components/home/book/BookingFlow";
-import type { ServiceType } from "@/lib/booking";
+import { ClosedNotice } from "@/components/shared/ClosedNotice";
 
 export const metadata: Metadata = {
-  title: "Book your first clean · Tarnshire",
-  description:
-    "Book a Tarnshire clean in Didsbury, Chorlton, or Withington. Transparent pricing, same cleaner every visit, four-step booking.",
+  title: "Not taking bookings · Tarnshire",
+  description: "Tarnshire is not taking bookings at the moment.",
+  robots: { index: false, follow: true },
   alternates: { canonical: "/home/book" },
   openGraph: {
     title: "Tarnshire · Book your first clean",
@@ -19,32 +18,20 @@ export const metadata: Metadata = {
   },
 };
 
-type SearchParams = Promise<{ [key: string]: string | string[] | undefined }>;
-
-export default async function BookingPage({
-  searchParams,
-}: {
-  searchParams: SearchParams;
-}) {
-  const sp = await searchParams;
-  const rawService = Array.isArray(sp.service) ? sp.service[0] : sp.service;
-  const serviceType: ServiceType = rawService === "deep_clean" ? "deep_clean" : "standard";
-  const isDeepClean = serviceType === "deep_clean";
-
+export default function BookingPage() {
   return (
     <>
       <SiteHeader />
       <main>
         <PageHero
-          eyebrow={isDeepClean ? "Book a deep clean" : "Book your first clean"}
-          headline={isDeepClean ? "Four hours. Top to bottom." : "Four steps. Then we visit."}
-          lede={
-            isDeepClean
-              ? "A one-off, intensive clean for move-in, move-out, post-renovation, or whenever your home needs the deepest possible reset. 4-hour minimum visit. Estimated price updates as you go."
-              : "Tell us your postcode, your home, when we should visit, and where to send the confirmation. Estimated price updates as you go. We respond within 24 working hours to confirm the cleaner."
-          }
+          eyebrow="Bookings"
+          headline="Not taking bookings."
+          lede="Tarnshire is not taking new bookings at the moment. Nothing on this site takes payment or collects your details."
         />
-        <BookingFlow initialServiceType={serviceType} />
+        <ClosedNotice
+          heading="We're closed for now."
+          body="We aren't booking cleans in Didsbury, Chorlton or Withington at the moment, so there is no way to book or pay through this site. Thank you for your interest."
+        />
       </main>
       <SiteFooter />
     </>
