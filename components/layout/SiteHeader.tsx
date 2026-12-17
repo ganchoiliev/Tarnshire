@@ -30,21 +30,21 @@ export function SiteHeader() {
               </Link>
             ))}
           </nav>
-          <Button href="/home/book" variant="accent" size="md">
-            Book a clean
+          <Button href="/about" variant="accent" size="md">
+            About Tarnshire
           </Button>
         </div>
 
         {/* Mobile + tablet (below lg): primary booking CTA + menu trigger (opens an accessible panel) */}
         <div className="flex items-center gap-2 lg:hidden">
           <Button
-            href="/home/book"
+            href="/about"
             variant="accent"
             size="sm"
             showArrow={false}
             className="whitespace-nowrap"
           >
-            Book a clean
+            About
           </Button>
           <MobileNav navLinks={navLinks} />
         </div>

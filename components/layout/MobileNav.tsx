@@ -173,12 +173,12 @@ export function MobileNav({ navLinks }: { navLinks: NavLink[] }) {
 
             <div className="mt-auto px-6 pb-10 pt-8">
               <Button
-                href="/home/book"
+                href="/about"
                 variant="accent"
                 size="lg"
                 className="w-full justify-center"
               >
-                Book a clean
+                About Tarnshire
               </Button>
             </div>
           </motion.div>

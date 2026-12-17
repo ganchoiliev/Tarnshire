@@ -117,29 +117,6 @@ export function HomeHero() {
             Vetted, insured, same cleaner every visit. A weekly hour returned to your week.
           </motion.p>
           <motion.div className="flex flex-col items-start gap-4" {...pieceProps}>
-            <Link
-              href="/home/book"
-              className="group inline-flex items-start gap-2 no-underline"
-            >
-              <span
-                aria-hidden
-                className="mt-[7px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[var(--color-mineral)]"
-              />
-              <span style={{ fontSize: "var(--text-body-sm)", lineHeight: 1.4 }}>
-                <span
-                  className="font-medium uppercase text-[var(--color-mineral-deep)]"
-                  style={{ letterSpacing: "var(--tracking-label)" }}
-                >
-                  Launch offer
-                </span>
-                <span className="text-[var(--color-neutral-700)] transition-colors duration-[var(--duration-fast)] group-hover:text-[var(--color-ink)]">
-                  {", 20% off your first three weekly cleans, for our first ten customers"}
-                </span>
-                <span aria-hidden className="text-[var(--color-mineral)]">
-                  {" →"}
-                </span>
-              </span>
-            </Link>
             <div className="flex flex-wrap items-center gap-6">
               {/* Hero CTA refinement. The lg primitive's 64/24px padding and
                   16px arrow gap read as a heavy slab here (and force a two-line
@@ -151,12 +128,12 @@ export function HomeHero() {
                   so a plain className can't beat the primitive's utilities; scoped
                   to this one instance, so every other Button usage is untouched. */}
               <Button
-                href="/home/book"
+                href="/about"
                 variant="accent"
                 size="lg"
                 className="px-6! py-3! gap-2! rounded-[var(--radius-xs)]!"
               >
-                Book your first clean
+                About Tarnshire
               </Button>
               <Link
                 href="/home/pricing"

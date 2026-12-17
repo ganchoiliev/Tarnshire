@@ -10,7 +10,6 @@ import { HowItWorks } from "@/components/home/HowItWorks";
 import { PricingSnapshot } from "@/components/home/PricingSnapshot";
 import { VettingChecklist } from "@/components/home/VettingChecklist";
 import { CleanerCoverage } from "@/components/home/CleanerCoverage";
-import { LaunchOffer } from "@/components/home/LaunchOffer";
 import { Reviews } from "@/components/home/Reviews";
 import { EditorialPullQuote } from "@/components/home/EditorialPullQuote";
 import { FinalCTA } from "@/components/home/FinalCTA";
@@ -42,7 +41,6 @@ export default function HomePage() {
         <PricingSnapshot />
         <VettingChecklist />
         <CleanerCoverage />
-        <LaunchOffer />
         <Reviews />
         <EditorialPullQuote />
         <FinalCTA />
